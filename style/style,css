@@ -1,4 +1,4 @@
-git@font-face{
+@font-face{
     fonr-famiy: 'lalazar';
     src: url('../assets/fonts/Lalezar.ttf')
 }
