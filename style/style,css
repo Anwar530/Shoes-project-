@@ -1,0 +1,8 @@
+git@font-face{
+    fonr-famiy: 'lalazar';
+    src: url('../assets/fonts/Lalezar.ttf')
+}
+@font-face{
+    font-family:'lalazar';
+    src: url("../assets/fonts/Yekan.ttf")
+}
